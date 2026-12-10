@@ -1,0 +1,2 @@
+[functions.byd-webhook]
+verify_jwt = false
